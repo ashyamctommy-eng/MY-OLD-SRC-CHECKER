@@ -1,0 +1,4 @@
+requests
+Faker
+beautifulsoup4
+pyTelegramBotAPI

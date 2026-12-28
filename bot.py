@@ -5,8 +5,8 @@ from datetime import datetime, timedelta
 from handler import process_payment, process_tool
 
 # --- Configuration ---
-TOKEN = "8797516714:AAF_XteGtXtmvyXjP--Fwp2CE2cQc-i4dyA"
-OWNER_ID = 8344661985 
+TOKEN = "8766173350:AAFGjUBKnzhxRBscbznll22roBySzQ02HOA"
+OWNER_ID = 5541778617 
 bot = telebot.TeleBot(TOKEN, parse_mode="HTML")
 
 # --- Directories & Files Setup ---
